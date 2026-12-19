@@ -1,0 +1,5 @@
+tirion: session sess_cbdd5b7dc7a20d07
+```
+obj['context_pressure_critical']
+```
+tirion: completed in 3m 15s, no tool calls, qwen2.5-coder-1.5b, 10,441 input and 10 output tokens, $0.00, session sess_cbdd5b7dc7a20d07

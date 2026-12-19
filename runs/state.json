@@ -1,0 +1,17 @@
+{
+  "startedAt": "2026-12-19T07:20:19.376Z",
+  "cycle": 2,
+  "phase": "report",
+  "seenIssueIds": [
+    7117773227,
+    7117772957,
+    7117772628,
+    7117772303
+  ],
+  "lastCycleAt": "2026-12-19T07:22:18.939Z",
+  "totals": {
+    "issuesTriaged": 4,
+    "fallbacks": 0,
+    "errors": 0
+  }
+}

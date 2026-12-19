@@ -1,3 +1,6 @@
 node_modules/
 .env
-runs/*.log
+*.tmp
+llama-server.log
+runs/stdout.log
+.omega/
