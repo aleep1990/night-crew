@@ -66,6 +66,30 @@ The agents themselves run on Omega (`@future-agi/omega-core`) with
 `ChatCompletionsCompatibleProvider` against the local llama.cpp server —
 free local model, no API key, no paid service anywhere.
 
+## Run evidence (19–21 Dec 2026)
+
+The committed `runs/` files are the real unattended run, not a simulation:
+
+- `runs/night-crew.log` spans 2026-12-19T07:20:19Z to
+  2026-12-21T09:13:34Z with 32 completed cycles (1–12, 14–28, 30–34);
+  `runs/morning-report.md` holds one section per completed cycle and
+  `runs/state.json` is the final checkpoint.
+- The final segment resumed from checkpoint at 2026-12-20T20:50:31Z and
+  ran unattended past the 6-hour mark (cycle 23 done
+  2026-12-21T02:46:34Z) through cycle 34 done 2026-12-21T09:13:00Z —
+  12h22m elapsed in that segment.
+- Honestly, it was not one uninterrupted process: the host VM was
+  replaced several times, and the crew resumed from its checkpoint each
+  time (resumes at 22:29, 00:59, 02:44, 04:44, 06:44 and 08:29 UTC in
+  the final segment; earlier segments on 19–20 Dec had multi-hour gaps
+  before a watchdog service was added). Two cycles (13 and 29) were
+  interrupted mid-collect and superseded by the next cycle. One collector
+  generation and one reporter generation ran away and were cut over to
+  the deterministic fallback. GitHub's unauthenticated rate limit (403)
+  hit cycles 15–22. Final totals: 4 unique issues triaged (only cycle 1
+  saw fresh issues), 12 fallbacks, 9 errors — every one of them logged,
+  none hidden.
+
 ## SonarQube
 
 Project link: _pending parent browser step_ (see
