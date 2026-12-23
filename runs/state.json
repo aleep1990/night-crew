@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-19T07:20:19.376Z",
-  "cycle": 34,
+  "startedAt": "2026-12-23T10:11:55.657Z",
+  "cycle": 3,
   "phase": "sleep",
   "seenIssueIds": [
     7117773227,
@@ -8,10 +8,10 @@
     7117772628,
     7117772303
   ],
-  "lastCycleAt": "2026-12-21T09:13:00.352Z",
+  "lastCycleAt": "2026-12-23T11:23:40.822Z",
   "totals": {
     "issuesTriaged": 4,
-    "fallbacks": 12,
-    "errors": 9
+    "fallbacks": 2,
+    "errors": 0
   }
 }

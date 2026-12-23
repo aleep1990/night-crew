@@ -1,0 +1,12 @@
+2026-12-23T06:12:36.210Z night crew starting fresh
+2026-12-23T06:12:36.212Z cycle 1 start
+2026-12-23T06:12:37.984Z cycle 1 fetched issues=4 fresh=4 repos=15 needsAttention=4
+2026-12-23T06:13:16.801Z cycle 1 collector done chars=332
+2026-12-23T06:13:20.100Z cycle 1 classifier raw #4: feature P2
+2026-12-23T06:13:21.501Z cycle 1 classifier raw #3: feature P1
+2026-12-23T06:13:22.990Z cycle 1 classifier raw #2: feature P1
+2026-12-23T06:13:24.389Z cycle 1 classifier raw #1: feature P2
+2026-12-23T06:13:24.389Z cycle 1 triaged #4 feature P2 Feature: morning report as one-page markdown digest
+2026-12-23T06:13:24.390Z cycle 1 triaged #3 feature P1 Bug: classifier sometimes returns non-JSON labels
+2026-12-23T06:13:24.391Z cycle 1 triaged #2 feature P1 Connect SonarQube Cloud and pass quality gate
+2026-12-23T06:13:24.391Z cycle 1 triaged #1 feature P2 Record 3-minute demo video with pull-the-plug test

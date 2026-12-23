@@ -1,0 +1,7 @@
+2026-12-23T05:03:07.842Z night crew starting fresh
+2026-12-23T05:03:07.845Z cycle 1 start
+2026-12-23T05:03:09.801Z cycle 1 fetch error: GitHub 403 for https://api.github.com/repos/aleep1990/night-crew/issues?state=open&per_page=50
+2026-12-23T05:03:09.801Z cycle 1 fetched issues=0 fresh=0 repos=0 needsAttention=0
+2026-12-23T05:03:17.538Z cycle 1 collector done chars=49
+2026-12-23T05:05:55.467Z cycle 1 done cycle=1 fresh=0 open=0 reposChecked=0 needsAttention=0 fallbacks=0 errors=1
+2026-12-23T05:05:55.467Z sleeping 30 minutes until next cycle

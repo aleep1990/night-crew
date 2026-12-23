@@ -1,0 +1,27 @@
+2026-12-23T06:47:37.572Z night crew starting fresh
+2026-12-23T06:47:37.574Z cycle 1 start
+2026-12-23T06:47:38.871Z cycle 1 fetched issues=4 fresh=4 repos=15 needsAttention=4
+2026-12-23T06:48:35.189Z cycle 1 collector done chars=594
+2026-12-23T06:48:38.781Z cycle 1 classifier raw #4: feature P2
+2026-12-23T06:48:39.688Z cycle 1 classifier raw #3: bug P2
+2026-12-23T06:48:41.583Z cycle 1 classifier raw #2: feature P1
+2026-12-23T06:48:42.906Z cycle 1 classifier raw #1: feature P2
+2026-12-23T06:48:42.907Z cycle 1 triaged #4 feature P2 Feature: morning report as one-page markdown digest
+2026-12-23T06:48:42.907Z cycle 1 triaged #3 bug P2 Bug: classifier sometimes returns non-JSON labels
+2026-12-23T06:48:42.907Z cycle 1 triaged #2 feature P1 Connect SonarQube Cloud and pass quality gate
+2026-12-23T06:48:42.907Z cycle 1 triaged #1 feature P2 Record 3-minute demo video with pull-the-plug test
+2026-12-23T06:49:23.583Z cycle 1 done cycle=1 fresh=4 open=4 reposChecked=15 needsAttention=4 fallbacks=0 errors=0
+2026-12-23T06:49:23.592Z sleeping 30 minutes until next cycle
+2026-12-23T07:19:23.693Z cycle 2 start
+2026-12-23T07:19:25.037Z cycle 2 fetched issues=4 fresh=0 repos=15 needsAttention=4
+2026-12-23T07:20:46.810Z cycle 2 collector done chars=121
+2026-12-23T07:20:56.017Z cycle 2 classifier raw #4: feature, P2
+2026-12-23T07:21:02.535Z cycle 2 classifier raw #3: bug P3
+2026-12-23T07:21:11.614Z cycle 2 classifier raw #2: plugin P1
+2026-12-23T07:21:14.684Z cycle 2 classifier raw #1: feature P1
+2026-12-23T07:21:14.684Z cycle 2 triaged #4 feature P2 Feature: morning report as one-page markdown digest
+2026-12-23T07:21:14.684Z cycle 2 triaged #3 bug P3 Bug: classifier sometimes returns non-JSON labels
+2026-12-23T07:21:14.684Z cycle 2 triaged #2 chore P1 Connect SonarQube Cloud and pass quality gate
+2026-12-23T07:21:14.684Z cycle 2 triaged #1 feature P1 Record 3-minute demo video with pull-the-plug test
+2026-12-23T07:22:13.085Z cycle 2 done cycle=2 fresh=0 open=4 reposChecked=15 needsAttention=4 fallbacks=1 errors=0
+2026-12-23T07:22:13.086Z sleeping 30 minutes until next cycle
